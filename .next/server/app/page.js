@@ -1,0 +1,13 @@
+var R=require("../chunks/ssr/[turbopack]_runtime.js")("server/app/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0vekxjp._.js")
+R.c("server/chunks/ssr/0psb_next_dist_esm_build_templates_app-page_0c5ba95.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0ipmy-u._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0o7-29o._.js")
+R.c("server/chunks/ssr/Hasegawa-Tohaku-Bio_app_layout_tsx_0mzck79._.js")
+R.c("server/chunks/ssr/0psb_next_dist_client_components_0.gt36u._.js")
+R.c("server/chunks/ssr/0psb_next_dist_client_components_builtin_forbidden_0k37dt~.js")
+R.c("server/chunks/ssr/0psb_next_dist_client_components_builtin_unauthorized_11q31au.js")
+R.c("server/chunks/ssr/0psb_next_dist_client_components_builtin_global-error_0g.5g-8.js")
+R.c("server/chunks/ssr/Hasegawa-Tohaku-Bio__next-internal_server_app_page_actions_0pk-k0v.js")
+R.m(74765)
+module.exports=R.m(74765).exports
