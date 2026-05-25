@@ -53,16 +53,16 @@ export default function HomePage() {
   art_title="Pine Trees Screen"
   subtitle="Introduction"
   description="
-    Hasegawa Tōhaku (1539–1610) started his career as a Buddhist painter in Nanao. After moving to Kyoto, he studied with and competed against the well known Kanō school. Eventually, however, he began rejecting the school's style
-     in favor of quieter Zen-inspired ink paintings. His success led to important commissions for Toyotomi Hideyoshi, helping establish him as one of the most important artists of the 
+    Hasegawa Tōhaku (1539–1610) started his career as a Buddhist painter in Nanao. After moving to Kyoto, he studied with and competed against the Kanō school which was famous for raising many notorious artists of the time frame. Eventually, however, he began rejecting the school's style
+     in favor of quieter Zen-inspired ink paintings which you can see in his Pine Trees Screen. His success led to important commissions for Toyotomi Hideyoshi, helping establish him as one of the most important artists of the 
      16th century. Despite professional success and influence, Tōhaku experienced personal tragedy later in life, including the death of his son, but he continued painting 
      until his death in Kyoto in 1610.
   "
   details="
     Created during the Momoyama period in the late 16th century,
-    Pine Trees is considered one of the greatest masterpieces of
-    Japanese ink painting. Tōhaku uses negative space as atmosphere,
-    allowing mist itself to become part of the composition. This painting is his most well known and is currently housed in the Tokyo National Museum.
+    Pine Trees is considered one of most famous
+    Japanese ink paintings. Tōhaku uses negative space to create an atmosphere,
+    allowing mist itself to become part of the composition. This painting is his most well known and is currently housed in the Tokyo National Museum. I consider this to be his magnum opus.
   "
   image="/images/pine-trees.png"
 />
@@ -74,14 +74,14 @@ export default function HomePage() {
         art_title="Portrait of Takeda Shingen"
         subtitle="Early Life"
         description="
-         Hasegawa Tōhaku was born in 1539 in Nanao, a town on Japan’s Noto Peninsula, during a time of political instability and constant warfare in Japan. 
-         Little is known about his childhood, but he likely grew up in a family connected to local artisan or samurai culture, which exposed him early to religious art and traditional 
-         painting techniques. Before becoming famous in Kyoto, Tōhaku worked primarily as a Buddhist painter, creating devotional images, portraits of monks, and temple artwork for 
-         local religious communities. This early training deeply shaped his artistic style, teaching him precision, restraint, and the spiritual atmosphere that later became central 
-         to his famous monochrome ink paintings. This is also when his alter ego, Hasegawa Nobuharu, is thought to have started.
+         Hasegawa Tōhaku was born in 1539 in Nanao, a town on Japan’s Noto Peninsula, during a time of political instability and constant warfare. 
+         There is little known about his childhood, but he seems to have grown up in a family connected to local artisan/samurai culture. This exposed him early to religious art and traditional 
+         painting techniques. Before becoming famous in Kyoto, Tōhaku worked primarily as a Buddhist painter. In this role he created devotional images, portraits of monks, and artwork for temples in 
+         local religious communities. This early training deeply shaped his artistic style and taught him precision, restraint, and the spiritual atmosphere that later became central 
+         to his famous monochrome ink paintings. This is also when his alter ego, Hasegawa Nobuharu, is thought to have started. Though there is much speculation as to whether this other artists is Tōhaku.
         "
-        details="Portrait of Takeda Shingen portrays Takeda Shingen as a calm and disciplined ruler rather than an aggressive warrior. Tōhaku uses muted colors, careful linework, and a 
-        simple composition to emphasize Shingen’s authority, wisdom, and inner strength. The portrait also reflects Tōhaku’s Buddhist training through its restraint, balance, and quiet 
+        details="Portrait of Takeda Shingen portray the man as a calm and disciplined ruler rather than the aggressive warrior he's known to be. Tōhaku uses muted colors, careful linework, and a 
+        simple composition to emphasize Shingen’s authority, wisdom, and inner strength. The portrait also reflects onto Tōhaku and his Buddhist training through its restraint, balance, and quiet 
         spiritual atmosphere."
         image="/images/early-style.png"
       />
@@ -92,16 +92,16 @@ export default function HomePage() {
   art_title="Maple"
   subtitle="Schooling"
   description="
-    After moving to Kyoto, Hasegawa Tōhaku entered the artistic world dominated by the Kanō school, led by painters such as Kanō Eitoku. While he learned from their large, colorful, 
-    and decorative style, Tōhaku eventually rejected it in favor of simpler monochrome ink paintings inspired by Zen Buddhism and Chinese art traditions. His growing success allowed 
-    him to establish the Hasegawa school, where he taught his own artistic philosophy centered on atmosphere, restraint, and spirituality rather than pure luxury and power. The school 
+    After moving to Kyoto, Hasegawa Tōhaku formally entered the artistic world. This world was dominated by the Kanō school, led by painters such as Kanō Eitoku who later would become Tōhaku's rival. While he learned from their large, colorful, 
+    and decorative style, Tōhaku would eventually reject the teachings in favor of simpler monochrome ink paintings inspired by Zen Buddhism. Throughout his time at Kanō he manged to gain some success which allowed 
+    him to establish the Hasegawa school. Here he taught his own artistic philosophy centered on atmosphere, restraint, and spirituality rather than pure luxury and power. The school 
     continued after his death through his students and descendants, helping preserve his influence within Japanese art history.
   "
   details="
   
-Maple showcases Hasegawa Tōhaku’s ability to combine detailed natural imagery with a calm, atmospheric mood. The painting focuses on the twisting branches and vibrant leaves of a maple 
+Maple showcases Hasegawa Tōhaku’s ability to combine detailed natural imagery with a calm mood. The painting focuses on the twisting branches and vibrant leaves of a maple 
 tree, using delicate brushwork and subtle contrasts to create a sense of movement and seasonal beauty. While the work still reflects Tōhaku’s Zen-inspired simplicity and use of open 
-space, its decorative elegance, bold composition, and attention to rich natural forms show influence from the style of the Kanō school.
+space, its decorative elegance, bold composition, and attention to rich natural forms show influence from the style of the Kanō school. This piece acts as a sort of middle ground between his preference and what he was taught.
   "
   image="/images/maple-tree.png"
 />
@@ -112,10 +112,10 @@ space, its decorative elegance, bold composition, and attention to rich natural 
         art_title="Cranes in Bamboo Grove"
         subtitle="Acclaim"
         description="
-          As Hasegawa Tōhaku grew in fame, he gained the attention of the powerful ruler Toyotomi Hideyoshi, who became one of his most important patrons during the late 1500s. 
+          As the years went on and Hasegawa Tōhaku grew in fame, he gained the attention of the powerful ruler Toyotomi Hideyoshi, who became his most important patrons during the late 1500s. 
           Hideyoshi commissioned Tōhaku to create paintings and decorative works for temples and elite spaces, allowing him to compete directly with the dominant Kanō school for major 
-          artistic projects. During this period, Tōhaku produced some of his most famous works, including serene monochrome landscapes like Pine Trees and Cranes in Bamboo Grove 
-          (right), which contrasted sharply with the bright gold and lavish style favored by many court painters.
+          artistic projects. There was a rivalry for attention from HIdeyoshi between Tōhaku and Kanō, though with the latter's death, Tōhaku won. During this period, he produced some of his most famous works, including serene landscapes like Pine Trees and Cranes in Bamboo Grove 
+          (right), which contrasted sharply with the bright gold and lavish style favored by many court painters. This independency in Tōhaku's style helped him gain his notoriety within the space.
         "
         details="Cranes in Bamboo Grove represents a culmination of everything Hasegawa Tōhaku learned throughout his career. The painting combines the precise brushwork and restraint 
         from his early Buddhist training with the large-scale elegance and compositional confidence he developed later in Kyoto. The detailed cranes, flowing bamboo, and careful use of 
