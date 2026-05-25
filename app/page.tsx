@@ -53,7 +53,7 @@ export default function HomePage() {
   art_title="Pine Trees Screen"
   subtitle="Introduction"
   description="
-    Hasegawa Tōhaku (1539–1610) first trained as a Buddhist painter in his Nanao. After moving to Kyoto, he studied with and competed against the well known Kanō school. Eventually, however, he began rejecting the school's style
+    Hasegawa Tōhaku (1539–1610) started his career as a Buddhist painter in Nanao. After moving to Kyoto, he studied with and competed against the well known Kanō school. Eventually, however, he began rejecting the school's style
      in favor of quieter Zen-inspired ink paintings. His success led to important commissions for Toyotomi Hideyoshi, helping establish him as one of the most important artists of the 
      16th century. Despite professional success and influence, Tōhaku experienced personal tragedy later in life, including the death of his son, but he continued painting 
      until his death in Kyoto in 1610.
