@@ -146,11 +146,11 @@ space, its decorative elegance, bold composition, and attention to rich natural 
             </p>
 
             <h2 className="font-serif text-5xl lg:text-7xl mb-10">
-              Silence as Art
+              Beyond
             </h2>
 
             <p className="text-lg lg:text-xl leading-relaxed text-neutral-300">
-I chose to do my project on Hasegawa Tōhaku for this course due to my personal love for art and the having prior knowledge of the artist. Learning more about him showed the lasting impact his work has had on artists throughout history. Tōhaku’s paintings stand out for 
+I chose to do my project on Hasegawa Tōhaku for this course due to my personal love for art and having prior knowledge of the artist. Learning more about him showed the lasting impact his work has had on artists throughout history. Tōhaku’s paintings stand out for 
 their balance of simplicity, atmosphere, and emotion, showing how powerful art can be without being overly complicated. His ability to develop his own style while learning from 
 different artistic traditions is especially inspiring, and his works continue to influence modern artists today through their beauty and timelessness like Higashiyama Kaii. Thank you for listening!
             </p>
